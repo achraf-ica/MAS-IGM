@@ -1,0 +1,40 @@
+<svg aria-label="Lab 1 NetLogo, then lab 2 Mesa, then lab 3 agents that talk, then lab 4 the project" class="sysmap" height="150" role="img" viewBox="0 0 760 150" width="760" xmlns="http://www.w3.org/2000/svg">
+<defs>
+<marker id="arr" markerHeight="7" markerWidth="7" orient="auto-start-reverse" refX="9" refY="5" viewBox="0 0 10 10">
+<path d="M0 0 L10 5 L0 10 z" fill="#1a1a1a"></path>
+</marker>
+</defs>
+<g>
+<text class="tag" fill="#777" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="10.5px" x="8" y="18">LAB 1 · 2 OCT</text>
+<rect class="box" fill="none" height="72" stroke="#1a1a1a" stroke-width="1.5" width="164" x="8" y="28"></rect>
+<text class="lbl" fill="#1a1a1a" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13px" x="20" y="52">NetLogo</text>
+<text class="sub" fill="#777" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="11px" x="20" y="70">emergence by hand:</text>
+<text class="sub" fill="#777" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="11px" x="20" y="86">a jam from nowhere</text>
+</g>
+<g>
+<text class="tag" fill="#777" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="10.5px" x="204" y="18">LAB 2 · 16 OCT</text>
+<rect class="box" fill="none" height="72" stroke="#1a1a1a" stroke-width="1.5" width="164" x="204" y="28"></rect>
+<text class="lbl" fill="#1a1a1a" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13px" x="216" y="52">Mesa</text>
+<text class="sub" fill="#777" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="11px" x="216" y="70">the same road in Python,</text>
+<text class="sub" fill="#777" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="11px" x="216" y="86">from an empty file</text>
+</g>
+<g>
+<text class="tag" fill="#777" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="10.5px" x="400" y="18">LAB 3 · 27 OCT</text>
+<rect class="box" fill="none" height="72" stroke="#1a1a1a" stroke-width="1.5" width="164" x="400" y="28"></rect>
+<text class="lbl" fill="#1a1a1a" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13px" x="412" y="52">Agents that talk</text>
+<text class="sub" fill="#777" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="11px" x="412" y="70">taxi dispatch, Contract</text>
+<text class="sub" fill="#777" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="11px" x="412" y="86">Net, auctions</text>
+</g>
+<g>
+<text class="tag" fill="#777" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="10.5px" x="596" y="18">LAB 4 · 10 NOV</text>
+<rect class="box" fill="none" height="72" stroke="#1a1a1a" stroke-width="1.5" style="stroke-width:2.5" width="156" x="596" y="28"></rect>
+<text class="lbl" fill="#1a1a1a" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13px" x="608" y="52">The project</text>
+<text class="sub" fill="#777" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="11px" x="608" y="70">a mobility MAS of</text>
+<text class="sub" fill="#777" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="11px" x="608" y="86">your own</text>
+</g>
+<path class="wire" d="M172 64 L202 64" fill="none" marker-end="url(#arr)" stroke="#1a1a1a" stroke-width="1.2"></path>
+<path class="wire" d="M368 64 L398 64" fill="none" marker-end="url(#arr)" stroke="#1a1a1a" stroke-width="1.2"></path>
+<path class="wire" d="M564 64 L594 64" fill="none" marker-end="url(#arr)" stroke="#1a1a1a" stroke-width="1.2"></path>
+<path class="wire" d="M90 112 L90 124 L674 124 L674 112" fill="none" stroke="#1a1a1a" stroke-width="1.2" style="stroke:#bbb;stroke-dasharray:4 3"></path>
+<text class="rowlbl" fill="#999" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="11px" text-anchor="middle" x="382" y="142">practical exam, 24 and 25 November: NetLogo and Mesa, on the machines</text>
+</svg>
